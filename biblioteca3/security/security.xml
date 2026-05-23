@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <record id="Administrador_biblioteca" model="res.groups">
+      <field name="name">Administrador biblioteca</field>
+    </record>
+    <record id="Gestor_biblioteca" model="res.groups">
+      <field name="name">Gestor biblioteca</field>
+    </record>
+    <record id="Empleado_biblioteca" model="res.groups">
+      <field name="name">Empleado biblioteca</field>
+    </record>
+  </data>
+</odoo>

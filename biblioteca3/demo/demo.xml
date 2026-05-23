@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data noupdate="1">
+
+    <!-- ═══════════════ LIBROS ═══════════════ -->
+
+    <record id="libro_demo_1" model="biblioteca.libro">
+      <field name="idIsbn">978-84-376-0494-7</field>
+      <field name="titulo">DON QUIJOTE DE LA MANCHA</field>
+      <field name="autor">MIGUEL DE CERVANTES</field>
+      <field name="editorial">Cátedra</field>
+      <field name="anio">1605</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_2" model="biblioteca.libro">
+      <field name="idIsbn">978-84-339-7429-2</field>
+      <field name="titulo">CIEN AÑOS DE SOLEDAD</field>
+      <field name="autor">GABRIEL GARCIA MARQUEZ</field>
+      <field name="editorial">Debolsillo</field>
+      <field name="anio">1967</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_3" model="biblioteca.libro">
+      <field name="idIsbn">978-84-206-7588-3</field>
+      <field name="titulo">EL MUNDO DE SOFIA</field>
+      <field name="autor">JOSTEIN GAARDER</field>
+      <field name="editorial">Siruela</field>
+      <field name="anio">1991</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_4" model="biblioteca.libro">
+      <field name="idIsbn">978-84-430-0090-7</field>
+      <field name="titulo">UNA BREVE HISTORIA DEL TIEMPO</field>
+      <field name="autor">STEPHEN HAWKING</field>
+      <field name="editorial">Crítica</field>
+      <field name="anio">1988</field>
+      <field name="genero">ciencia</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_5" model="biblioteca.libro">
+      <field name="idIsbn">978-84-9759-434-6</field>
+      <field name="titulo">SAPIENS: DE ANIMALES A DIOSES</field>
+      <field name="autor">YUVAL NOAH HARARI</field>
+      <field name="editorial">Debate</field>
+      <field name="anio">2011</field>
+      <field name="genero">historia</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_6" model="biblioteca.libro">
+      <field name="idIsbn">978-84-678-5467-4</field>
+      <field name="titulo">EL NOMBRE DE LA ROSA</field>
+      <field name="autor">UMBERTO ECO</field>
+      <field name="editorial">Lumen</field>
+      <field name="anio">1980</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="False"/>
+    </record>
+
+    <record id="libro_demo_7" model="biblioteca.libro">
+      <field name="idIsbn">978-84-233-3479-0</field>
+      <field name="titulo">1984</field>
+      <field name="autor">GEORGE ORWELL</field>
+      <field name="editorial">Destino</field>
+      <field name="anio">1949</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_8" model="biblioteca.libro">
+      <field name="idIsbn">978-84-08-14455-4</field>
+      <field name="titulo">EL PRINCIPITO</field>
+      <field name="autor">ANTOINE DE SAINT-EXUPERY</field>
+      <field name="editorial">Salamandra</field>
+      <field name="anio">1943</field>
+      <field name="genero">infantil</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <record id="libro_demo_9" model="biblioteca.libro">
+      <field name="idIsbn">978-84-663-2152-1</field>
+      <field name="titulo">EL CODIGO DA VINCI</field>
+      <field name="autor">DAN BROWN</field>
+      <field name="editorial">Umbriel</field>
+      <field name="anio">2003</field>
+      <field name="genero">ficcion</field>
+      <field name="disponible" eval="False"/>
+    </record>
+
+    <record id="libro_demo_10" model="biblioteca.libro">
+      <field name="idIsbn">978-84-9790-777-7</field>
+      <field name="titulo">COSMOS</field>
+      <field name="autor">CARL SAGAN</field>
+      <field name="editorial">Planeta</field>
+      <field name="anio">1980</field>
+      <field name="genero">ciencia</field>
+      <field name="disponible" eval="True"/>
+    </record>
+
+    <!-- ═══════════════ SOCIOS ═══════════════ -->
+
+    <record id="socio_demo_1" model="biblioteca.socio">
+      <field name="idDni">12345678A</field>
+      <field name="nombre">CARLOS</field>
+      <field name="apellidos">GARCIA LOPEZ</field>
+      <field name="telefono">612345678</field>
+      <field name="email">carlos.garcia@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_2" model="biblioteca.socio">
+      <field name="idDni">23456789B</field>
+      <field name="nombre">MARIA</field>
+      <field name="apellidos">LOPEZ MARTINEZ</field>
+      <field name="telefono">698765432</field>
+      <field name="email">maria.lopez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_3" model="biblioteca.socio">
+      <field name="idDni">34567890C</field>
+      <field name="nombre">ALEJANDRO</field>
+      <field name="apellidos">RUIZ SANCHEZ</field>
+      <field name="telefono">655555555</field>
+      <field name="email">alejandro.ruiz@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_4" model="biblioteca.socio">
+      <field name="idDni">45678901D</field>
+      <field name="nombre">SOFIA</field>
+      <field name="apellidos">FERNANDEZ GARCIA</field>
+      <field name="telefono">677123456</field>
+      <field name="email">sofia.fernandez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_5" model="biblioteca.socio">
+      <field name="idDni">56789012E</field>
+      <field name="nombre">PABLO</field>
+      <field name="apellidos">MARTINEZ RODRIGUEZ</field>
+      <field name="telefono">633987654</field>
+      <field name="email">pablo.martinez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_6" model="biblioteca.socio">
+      <field name="idDni">67890123F</field>
+      <field name="nombre">LAURA</field>
+      <field name="apellidos">SANCHEZ PEREZ</field>
+      <field name="telefono">691234567</field>
+      <field name="email">laura.sanchez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_7" model="biblioteca.socio">
+      <field name="idDni">78901234G</field>
+      <field name="nombre">JORGE</field>
+      <field name="apellidos">PEREZ GONZALEZ</field>
+      <field name="telefono">666777888</field>
+      <field name="email">jorge.perez@email.com</field>
+      <field name="activo" eval="False"/>
+    </record>
+
+    <record id="socio_demo_8" model="biblioteca.socio">
+      <field name="idDni">89012345H</field>
+      <field name="nombre">ANA</field>
+      <field name="apellidos">GONZALEZ JIMENEZ</field>
+      <field name="telefono">712345678</field>
+      <field name="email">ana.gonzalez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_9" model="biblioteca.socio">
+      <field name="idDni">90123456I</field>
+      <field name="nombre">MIGUEL</field>
+      <field name="apellidos">JIMENEZ MORENO</field>
+      <field name="telefono">645678912</field>
+      <field name="email">miguel.jimenez@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <record id="socio_demo_10" model="biblioteca.socio">
+      <field name="idDni">01234567J</field>
+      <field name="nombre">LUCIA</field>
+      <field name="apellidos">MORENO ALVAREZ</field>
+      <field name="telefono">698012345</field>
+      <field name="email">lucia.moreno@email.com</field>
+      <field name="activo" eval="True"/>
+    </record>
+
+    <!-- ═══════════════ PRÉSTAMOS ═══════════════ -->
+
+    <record id="prestamo_demo_1" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST001</field>
+      <field name="socio" ref="socio_demo_1"/>
+      <field name="libro" ref="libro_demo_6"/>
+      <field name="fechaInicio">2030-06-01</field>
+      <field name="fechaDevol">2030-06-15</field>
+      <field name="devuelto" eval="False"/>
+      <field name="notas">Préstamo estándar de dos semanas.</field>
+    </record>
+
+    <record id="prestamo_demo_2" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST002</field>
+      <field name="socio" ref="socio_demo_2"/>
+      <field name="libro" ref="libro_demo_9"/>
+      <field name="fechaInicio">2030-06-05</field>
+      <field name="fechaDevol">2030-06-19</field>
+      <field name="devuelto" eval="False"/>
+      <field name="notas"></field>
+    </record>
+
+    <record id="prestamo_demo_3" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST003</field>
+      <field name="socio" ref="socio_demo_3"/>
+      <field name="libro" ref="libro_demo_1"/>
+      <field name="fechaInicio">2030-05-10</field>
+      <field name="fechaDevol">2030-05-24</field>
+      <field name="devuelto" eval="True"/>
+      <field name="notas">Devuelto en buen estado.</field>
+    </record>
+
+    <record id="prestamo_demo_4" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST004</field>
+      <field name="socio" ref="socio_demo_4"/>
+      <field name="libro" ref="libro_demo_2"/>
+      <field name="fechaInicio">2030-05-20</field>
+      <field name="fechaDevol">2030-06-03</field>
+      <field name="devuelto" eval="True"/>
+      <field name="notas"></field>
+    </record>
+
+    <record id="prestamo_demo_5" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST005</field>
+      <field name="socio" ref="socio_demo_5"/>
+      <field name="libro" ref="libro_demo_3"/>
+      <field name="fechaInicio">2030-06-08</field>
+      <field name="fechaDevol">2030-06-22</field>
+      <field name="devuelto" eval="False"/>
+      <field name="notas">Renovado una vez.</field>
+    </record>
+
+    <record id="prestamo_demo_6" model="biblioteca.prestamo">
+      <field name="idPrestamo">PREST006</field>
+      <field name="socio" ref="socio_demo_6"/>
+      <field name="libro" ref="libro_demo_4"/>
+      <field name="fechaInicio">2030-04-15</field>
+      <field name="fechaDevol">2030-04-29</field>
+      <field name="devuelto" eval="True"/>
+      <field name="notas">Devuelto con un día de retraso.</field>
+    </record>
+
+  </data>
+</odoo>

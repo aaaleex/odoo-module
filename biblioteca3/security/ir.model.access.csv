@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+admin_prestamos,Admin biblioteca prestamo,model_biblioteca_prestamo,biblioteca3.Administrador_biblioteca,1,1,1,1
+gestor_prestamos,Gestor biblioteca prestamo,model_biblioteca_prestamo,biblioteca3.Gestor_biblioteca,1,1,1,0
+empleado_prestamos,Empleado biblioteca prestamo,model_biblioteca_prestamo,biblioteca3.Empleado_biblioteca,1,0,0,0
+admin_socios,Admin biblioteca socio,model_biblioteca_socio,biblioteca3.Administrador_biblioteca,1,1,1,1
+gestor_socios,Gestor biblioteca socio,model_biblioteca_socio,biblioteca3.Gestor_biblioteca,1,1,1,0
+empleado_socios,Empleado biblioteca socio,model_biblioteca_socio,biblioteca3.Empleado_biblioteca,1,0,0,0
+admin_libros,Admin biblioteca libro,model_biblioteca_libro,biblioteca3.Administrador_biblioteca,1,1,1,1
+gestor_libros,Gestor biblioteca libro,model_biblioteca_libro,biblioteca3.Gestor_biblioteca,1,1,1,0
+empleado_libros,Empleado biblioteca libro,model_biblioteca_libro,biblioteca3.Empleado_biblioteca,1,0,0,0

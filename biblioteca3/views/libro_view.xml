@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+
+    <record id="libro_list_view" model="ir.ui.view">
+      <field name="name">Árbol Libros</field>
+      <field name="model">biblioteca.libro</field>
+      <field name="arch" type="xml">
+        <list string="Libros">
+          <field name="idIsbn"/>
+          <field name="titulo"/>
+          <field name="autor"/>
+          <field name="genero"/>
+          <field name="disponible"/>
+        </list>
+      </field>
+    </record>
+
+    <record id="libro_form_view" model="ir.ui.view">
+      <field name="name">Formulario Libro</field>
+      <field name="model">biblioteca.libro</field>
+      <field name="arch" type="xml">
+        <form string="Libro">
+          <sheet>
+            <group>
+              <group>
+                <field name="idIsbn"/>
+                <field name="titulo"/>
+                <field name="autor"/>
+                <field name="editorial"/>
+              </group>
+              <group>
+                <field name="anio"/>
+                <field name="genero"/>
+                <field name="disponible"/>
+              </group>
+            </group>
+            <notebook>
+              <page string="Préstamos realizados">
+                <field name="prestamos"/>
+              </page>
+            </notebook>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="libro_action" model="ir.actions.act_window">
+      <field name="name">Libros</field>
+      <field name="res_model">biblioteca.libro</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_biblioteca_libros"
+              name="Libros"
+              parent="menu_biblioteca_root"
+              action="libro_action"
+              sequence="3"/>
+
+  </data>
+</odoo>
